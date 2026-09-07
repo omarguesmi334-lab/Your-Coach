@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#00ff80"><meta name="description" content="Your Coach — مدربك الذكي الشخصي للتدريب والتغذية والالتزام.">
+<link rel="manifest" href="manifest.json"><title>Your Coach — مدربك الذكي الشخصي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--bg:#070a09;--card:#0d1210;--card2:#111814;--text:#f4f7f5;--muted:#9aa69f;--green:#00ff80;--line:#1b2720;--shadow:0 22px 70px #0008}
+.light{--bg:#f4f7f5;--card:#fff;--card2:#edf3ef;--text:#101512;--muted:#5c6961;--line:#dbe5df;--shadow:0 22px 60px #10201818}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#00ff8014,transparent 32%),var(--bg);color:var(--text);font-family:Cairo,Arial,sans-serif;transition:.25s}a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20;background:#070a09dd;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.light .nav{background:#f4f7f5ee}.logo{font-size:24px;font-weight:900}.logo span{color:var(--green)}.links{display:flex;gap:22px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}.actions{display:flex;gap:8px;align-items:center}.icon,.btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;padding:9px 13px;cursor:pointer;font:inherit}.primary{background:var(--green);color:#00170b;border:0;font-weight:900;padding:12px 19px;box-shadow:0 8px 28px #00ff8030}.ghost{font-weight:800}
+.hero{padding:80px 0 65px;display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.badge{display:inline-flex;border:1px solid #00ff8040;background:#00ff800b;color:var(--green);border-radius:99px;padding:7px 13px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(40px,5.4vw,70px);line-height:1.08;margin:18px 0}.hero h1 span{color:var(--green)}.hero p{font-size:17px;line-height:1.9;color:var(--muted);max-width:650px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.stats{display:flex;gap:30px;margin-top:32px;flex-wrap:wrap}.stat strong{font-size:23px;display:block}.stat small{color:var(--muted)}
+.phone{width:min(340px,100%);margin:auto;background:#080d0a;border:8px solid #1c2821;border-radius:38px;padding:13px;box-shadow:var(--shadow),0 0 80px #00ff8018;transform:rotate(2deg)}.screen{border-radius:27px;background:linear-gradient(160deg,#111b15,#07100b);padding:20px;min-height:580px}.mini{background:#17221b;border:1px solid #26362d;border-radius:16px;padding:14px;margin-top:13px}.bar{height:8px;background:#25332b;border-radius:9px;margin-top:10px;overflow:hidden}.bar i{display:block;width:78%;height:100%;background:var(--green)}.chart{height:110px;display:flex;align-items:end;gap:7px}.chart i{flex:1;background:var(--green);opacity:.7;border-radius:5px 5px 0 0}
+section{padding:75px 0}.section-title{text-align:center;max-width:720px;margin:0 auto 42px}.section-title h2{font-size:36px;margin:0 0 10px}.section-title p{color:var(--muted);line-height:1.8}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:22px;padding:25px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#00ff8055}.ico{font-size:28px}.card h3{margin:12px 0 7px}.card p{color:var(--muted);line-height:1.8}.demo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.input{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;margin:7px 0 15px;font:inherit}label{font-size:13px;color:var(--muted)}.result{font-size:25px;font-weight:900;color:var(--green);margin-top:16px}.pricing .featured{border-color:#00ff8055;position:relative}.tag{display:inline-block;color:#00170b;background:var(--green);border-radius:99px;padding:4px 9px;font-size:11px;font-weight:900}.price{font-size:35px;font-weight:900;margin:10px 0}.price small{font-size:12px;color:var(--muted);font-weight:600}.quote{font-size:16px;line-height:1.9}.person{color:var(--green);font-weight:800;margin-top:12px}.faq{max-width:850px;margin:auto}.faq button{width:100%;display:flex;justify-content:space-between;background:var(--card);color:var(--text);border:1px solid var(--line);padding:17px;border-radius:13px;margin-top:9px;cursor:pointer;font-weight:800}.answer{display:none;padding:13px 17px;color:var(--muted);line-height:1.8}.download{text-align:center;padding:55px}.footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#101814;color:var(--text);border:1px solid var(--line);padding:12px 18px;border-radius:12px;display:none;z-index:50}.hidden{display:none}
+@media(max-width:850px){.links{display:none}.hero{grid-template-columns:1fr}.phone{transform:none}.grid{grid-template-columns:1fr 1fr}.demo{grid-template-columns:1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-top:50px}.actions .download-nav{display:none}.hero h1{font-size:42px}.stats{gap:18px}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="container" style="display:flex;align-items:center;justify-content:space-between;width:100%">
+<a class="logo" href="#">Your <span>Coach</span></a><div class="links"><a href="#features">المميزات</a><a href="#demo">الأدوات</a><a href="#pricing">الأسعار</a><a href="#faq">FAQ</a></div>
+<div class="actions"><button class="icon" id="theme" title="Theme">☼</button><button class="icon" id="lang">EN</button><a class="btn primary download-nav" href="#download">تحميل التطبيق</a></div>
+</div></nav>
+<main>
+<section class="hero"><div class="container" style="display:contents">
+<div><span class="badge">🤖 AI FITNESS • YOUR COACH</span><h1 id="heroTitle">مدربك الذكي الشخصي <span>في جيبك.</span></h1><p id="heroDesc">خطط تمارين وتغذية مخصصة لهدفك، تتبع تقدمك، وحافظ على التزامك مع Your Coach — شريكك الرياضي في كل خطوة.</p>
+<div class="cta"><a class="btn primary" href="#download" id="ctaText">📱 تحميل التطبيق مجاناً</a><a class="btn ghost" href="#demo">▶ جرّب الآن</a></div>
+<div class="stats"><div class="stat"><strong>+50K</strong><small>تمرين مكتمل</small></div><div class="stat"><strong>98%</strong><small>رضا المستخدمين</small></div><div class="stat"><strong>24/7</strong><small>مساعد ذكي</small></div></div></div>
+<div class="phone"><div class="screen"><div style="display:flex;justify-content:space-between;color:#9aa69f">Good morning 👋 <b style="color:#00ff80">YC</b></div><h3>Today's Workout</h3><div class="mini"><small>Full Body • 42 min</small><h3>🔥 78% Complete</h3><div class="bar"><i></i></div></div><div class="mini"><b>Weekly Progress</b><div class="chart"><i style="height:45%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:62%"></i><i style="height:95%"></i><i style="height:76%"></i></div></div><div class="mini">🥗 <b>Nutrition</b><br><small>Protein 128g • Carbs 210g • Fat 62g</small></div><div class="mini">🤖 AI Coach<br><small>Ready to adjust today's plan.</small></div></div></div>
+</div></section>
+
+<section id="features"><div class="container"><div class="section-title"><h2>كل ما تحتاجه لتتقدم</h2><p>تدريب، تغذية، تتبع وأدوات ذكية في تجربة واحدة.</p></div><div class="grid" id="featureGrid">
+<div class="card"><div class="ico">🏋️</div><h3>برامج تدريبية ذكية</h3><p>خطط تضخيم، تنشيف، قوة أو تدريب منزلي حسب هدفك.</p></div><div class="card"><div class="ico">🤖</div><h3>AI Coach</h3><p>مساعد ذكي يساعدك على تحسين الخطة والأداء.</p></div><div class="card"><div class="ico">📈</div><h3>تتبع التقدم</h3><p>راقب الالتزام والأوزان والتطور مع الوقت.</p></div><div class="card"><div class="ico">🥗</div><h3>تغذية وسعرات</h3><p>احسب احتياجك وقدّم أهدافاً تقريبية للماكروز.</p></div><div class="card"><div class="ico">⚡</div><h3>1RM + مؤقت الراحة</h3><p>أدوات سريعة لتنظيم تدريبك وقياس قوتك.</p></div><div class="card"><div class="ico">☁️</div><h3>مزامنة البيانات</h3><p>جاهزة للربط مع backend عند إضافة الحسابات السحابية.</p></div>
+</div></div></section>
+
+<section id="demo"><div class="container"><div class="section-title"><h2>جرّب الأدوات الآن</h2><p>حسابات تقريبية تساعدك على البدء.</p></div><div class="demo">
+<div class="card"><h3>🔥 حاسبة السعرات</h3><label>الوزن (kg)</label><input class="input" id="w" type="number" min="1" value="75"><label>الطول (cm)</label><input class="input" id="h" type="number" min="1" value="175"><label>العمر</label><input class="input" id="a" type="number" min="1" value="20"><button class="btn primary" onclick="calories()">احسب احتياجي</button><div class="result" id="cal">— kcal/day</div><small style="color:var(--muted)">تقدير عام وليس نصيحة طبية.</small></div>
+<div class="card"><h3>💪 حاسبة 1RM</h3><label>الوزن المستخدم (kg)</label><input class="input" id="weight" type="number" min="1" value="80"><label>عدد التكرارات</label><input class="input" id="reps" type="number" min="1" max="30" value="8"><button class="btn primary" onclick="oneRM()">احسب 1RM</button><div class="result" id="rm">— kg</div><small style="color:var(--muted)">معادلة Epley التقريبية.</small></div>
+</div></div></section>
+
+<section id="pricing"><div class="container"><div class="section-title"><h2>اختر خطتك</h2><p>ابدأ مجاناً وطوّر تجربتك عندما تحتاج مزايا إضافية.</p></div><div class="grid pricing">
+<div class="card"><h3>Free</h3><div class="price">$0 <small>/ forever</small></div><p>✓ تمارين أساسية<br>✓ تتبع التقدم<br>✓ أدوات الحساب</p><a class="btn ghost" href="#download">ابدأ مجاناً</a></div>
+<div class="card featured"><span class="tag">الأكثر شعبية</span><h3>Pro</h3><div class="price">$<span id="proPrice">7.99</span> <small>/ month</small></div><p id="proFeatures">✓ AI Coach غير محدود<br>✓ خطط تدريب مخصصة<br>✓ تغذية وماكروز<br>✓ إحصائيات متقدمة</p><a class="btn primary" href="#download">ابدأ Pro</a></div>
+<div class="card"><h3>VIP</h3><div class="price">$<span id="vipPrice">59.99</span> <small>/ year</small></div><p>✓ كل مزايا Pro<br>✓ أفضل قيمة سنوية<br>✓ مزايا VIP المستقبلية</p><a class="btn ghost" href="#download">اختر VIP</a></div>
+</div></div></section>
+
+<section id="reviews"><div class="container"><div class="section-title"><h2>المستخدمون أولاً</h2><p>استبدل هذه النماذج بتقييمات حقيقية عند إطلاق التطبيق.</p></div><div class="grid" id="reviewGrid"><div class="card quote">“ساعدني التطبيق على تنظيم التمرين بدل التخمين كل يوم.”<div class="person">— Ahmed, Tunisia</div></div><div class="card quote">“أحببت الجمع بين التدريب والتغذية في مكان واحد.”<div class="person">— Sara, UAE</div></div><div class="card quote">“واجهة بسيطة، واضحة، وتحفزني على الاستمرار.”<div class="person">— Youssef, Morocco</div></div></div></div></section>
+
+<section id="faq"><div class="container"><div class="section-title"><h2>الأسئلة الشائعة</h2></div><div class="faq"><div><button>هل التطبيق مجاني؟ <span>＋</span></button><div class="answer">نعم، توجد خطة مجانية، مع مزايا إضافية في الخطط المدفوعة.</div></div><div><button>هل يعمل على Android و iPhone؟ <span>＋</span></button><div class="answer">نعم عند توفير إصدارات Android وiOS وربط أزرار التحميل بها.</div></div><div><button>هل أستطيع تخصيص التمارين؟ <span>＋</span></button><div class="answer">نعم، الخطة مصممة لتتغير حسب الهدف والمستوى والمعدات.</div></div><div><button>هل حساب السعرات دقيق 100%؟ <span>＋</span></button><div class="answer">لا، هو تقدير أولي وقد تختلف الاحتياجات الفعلية.</div></div></div></div></section>
+
+<section id="download"><div class="container"><div class="card download"><span class="badge">YOUR COACH</span><h2 style="font-size:38px">جاهز تبدأ رحلتك؟</h2><p style="color:var(--muted)">استخدم الروابط التي تضيفها من لوحة الإدارة.</p><div class="cta" style="justify-content:center"><a id="playLink" class="btn primary" target="_blank" rel="noopener">▶ Google Play</a><a id="iosLink" class="btn ghost" target="_blank" rel="noopener"> App Store</a><a id="pwaLink" class="btn ghost" target="_blank" rel="noopener">🌐 Web App</a></div></div></div></section>
+</main>
+<footer class="footer"><div class="container footerrow"><div><b style="color:var(--text)">Your <span style="color:var(--green)">Coach</span></b><br><small>Train smarter. Live stronger.</small></div><div>© 2026 Your Coach · <a href="admin.html">Admin</a></div></div></footer><div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script>
+const $=id=>document.getElementById(id);
+const defaults={content:{heroTitle:"مدربك الذكي الشخصي في جيبك.",heroDesc:"خطط تمارين وتغذية مخصصة لهدفك، تتبع تقدمك، وحافظ على التزامك مع Your Coach — شريكك الرياضي في كل خطوة.",ctaText:"📱 تحميل التطبيق مجاناً"},pricing:{proPrice:"7.99",vipPrice:"59.99",proFeatures:"AI Coach غير محدود\nخطط تدريب مخصصة\nتغذية وماكروز\nإحصائيات متقدمة"},features:{featureList:"برامج تدريبية ذكية\nAI Coach\nتتبع التقدم\nتغذية وسعرات\n1RM + مؤقت الراحة\nمزامنة البيانات"},reviews:{reviewsText:"ساعدني التطبيق على تنظيم التمرين بدل التخمين كل يوم.\nأحببت الجمع بين التدريب والتغذية في مكان واحد.\nواجهة بسيطة، واضحة، وتحفزني على الاستمرار."},downloads:{play:"",ios:"",pwa:""}};
+let sb=null;
+if(window.YC_SUPABASE_READY && window.supabase){ sb=window.supabase.createClient(window.YC_SUPABASE_URL,window.YC_SUPABASE_ANON_KEY); }
+function getLocal(k){try{return {...defaults[k],...JSON.parse(localStorage.getItem("yc_"+k)||"{}")}}catch{return defaults[k]}}
+async function getSection(k){
+  if(!sb) return getLocal(k);
+  try{const {data,error}=await sb.from('site_content').select('data').eq('section',k).maybeSingle();if(!error&&data?.data)return {...defaults[k],...data.data};}catch(e){}
+  return getLocal(k);
+}
+async function loadAll(){
+  const [c,p,f,r,d]=await Promise.all([getSection('content'),getSection('pricing'),getSection('features'),getSection('reviews'),getSection('downloads')]);
+  applyData(c,p,f,r,d);
+}
+function applyData(c,p,f,r,d){
+  $("heroTitle").textContent=c.heroTitle;$("heroDesc").textContent=c.heroDesc;$("ctaText").textContent=c.ctaText;
+  $("proPrice").textContent=p.proPrice;$("vipPrice").textContent=p.vipPrice;$("proFeatures").innerHTML=p.proFeatures.split("\n").filter(Boolean).map(x=>"✓ "+esc(x)).join("<br>");
+  let icons=["🏋️","🤖","📈","🥗","⚡","☁️"],fl=f.featureList.split("\n").filter(Boolean);$("featureGrid").innerHTML=fl.map((x,i)=>`<div class="card"><div class="ico">${icons[i%icons.length]}</div><h3>${esc(x)}</h3><p>ميزة ضمن تجربة Your Coach لمساعدتك على التقدم.</p></div>`).join("");
+  $("reviewGrid").innerHTML=r.reviewsText.split("\n").filter(Boolean).map(x=>`<div class="card quote">“${esc(x)}”<div class="person">— Your Coach user</div></div>`).join("");
+  [["playLink",d.play],["iosLink",d.ios],["pwaLink",d.pwa]].forEach(([id,u])=>{let a=$(id);if(u){a.href=u;a.style.display="inline-block";a.onclick=null}else{a.removeAttribute("href");a.style.opacity=".55";a.onclick=e=>{e.preventDefault();toast("أضف الرابط من لوحة الإدارة أولاً")}}});
+}
+function esc(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
+function calories(){let w=+$('w').value,h=+$('h').value,a=+$('a').value;if(w<=0||h<=0||a<=0)return toast('أدخل قيماً صحيحة');$('cal').textContent=Math.round((10*w+6.25*h-5*a+5)*1.45)+' kcal/day'}
+function oneRM(){let w=+$('weight').value,r=+$('reps').value;if(w<=0||r<=0)return toast('أدخل قيماً صحيحة');$('rm').textContent=(w*(1+r/30)).toFixed(1)+' kg'}
+$('theme').onclick=()=>{document.body.classList.toggle('light');$('theme').textContent=document.body.classList.contains('light')?'☾':'☼';localStorage.yc_theme=document.body.classList.contains('light')?'light':'dark'}
+if(localStorage.yc_theme==='light')$('theme').click();
+let en=false;$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';$('lang').textContent=en?'AR':'EN';if(en){$('heroTitle').textContent='Your smart personal coach in your pocket.';$('heroDesc').textContent='Personalized workout and nutrition plans, progress tracking, and smart guidance in one place.';$('ctaText').textContent='📱 Download the app'}else loadAll()};
+document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>{let a=b.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';b.querySelector('span').textContent=a.style.display==='block'?'−':'＋'});
+function toast(t){let x=$('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',2500)}
+loadAll();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script></body></html>
